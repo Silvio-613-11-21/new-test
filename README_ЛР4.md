@@ -42,7 +42,7 @@ R0-R1 .32, R1-R2 .36, R1-R3 .40, R2-R3 .44 | R0-R4 .48, R4-R5 .52, R4-R6 .56, R5
 * OSPF процесс **25**, зона 0, R4 — default-information originate.
 * **MD5** (key 1, пароль `cisco`) — только на транзитных линках R4–R5, R4–R6, R5–R6; одинаковый на обоих концах.
 * Статика: 4 суммарных маршрута на R0, default на R1 и R4.
-* Базовые настройки: hostname, enable secret, пароли console/vty, `service password-encryption`, баннер.
+* Базовые настройки: hostname и баннер MOTD (пароли **не** задавались по требованию).
 
 ## Таймер
 Блок `<ACTIVITY ...>` (ELAPSED, COUNTDOWNMS, COUNTDOWNLEFT, пароль активности, инструкции) **не изменялся** — проверено побайтовым сравнением. `ELAPSED="11355329"`, `COUNTDOWNMS="10000"`, `ENABLED="no"`.
