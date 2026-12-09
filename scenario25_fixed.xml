@@ -241,11 +241,9 @@
        <LINE>version 12.2</LINE>
        <LINE>no service timestamps log datetime msec</LINE>
        <LINE>no service timestamps debug datetime msec</LINE>
-       <LINE>service password-encryption</LINE>
        <LINE>!</LINE>
        <LINE>hostname R2</LINE>
        <LINE>!</LINE>
-       <LINE>enable secret 5 $1$mERr$9cTjUIEqNGurQiFU.ZeCi1</LINE>
        <LINE>!</LINE>
        <LINE>!</LINE>
        <LINE>!</LINE>
@@ -318,13 +316,10 @@
        <LINE>!</LINE>
        <LINE>!</LINE>
        <LINE>line con 0</LINE>
-       <LINE> password 7 0822455D0A16</LINE>
-       <LINE> login</LINE>
        <LINE>!</LINE>
        <LINE>line aux 0</LINE>
        <LINE>!</LINE>
        <LINE>line vty 0 4</LINE>
-       <LINE> password 7 0822455D0A16</LINE>
        <LINE> login</LINE>
        <LINE>!</LINE>
        <LINE>banner motd #Unauthorized access prohibited#</LINE>
@@ -594,11 +589,9 @@
        <LINE>version 12.2</LINE>
        <LINE>no service timestamps log datetime msec</LINE>
        <LINE>no service timestamps debug datetime msec</LINE>
-       <LINE>service password-encryption</LINE>
        <LINE>!</LINE>
        <LINE>hostname R1</LINE>
        <LINE>!</LINE>
-       <LINE>enable secret 5 $1$mERr$9cTjUIEqNGurQiFU.ZeCi1</LINE>
        <LINE>!</LINE>
        <LINE>!</LINE>
        <LINE>!</LINE>
@@ -660,13 +653,10 @@
        <LINE>!</LINE>
        <LINE>!</LINE>
        <LINE>line con 0</LINE>
-       <LINE> password 7 0822455D0A16</LINE>
-       <LINE> login</LINE>
        <LINE>!</LINE>
        <LINE>line aux 0</LINE>
        <LINE>!</LINE>
        <LINE>line vty 0 4</LINE>
-       <LINE> password 7 0822455D0A16</LINE>
        <LINE> login</LINE>
        <LINE>!</LINE>
        <LINE>banner motd #Unauthorized access prohibited#</LINE>
@@ -972,11 +962,9 @@
        <LINE>version 12.2</LINE>
        <LINE>no service timestamps log datetime msec</LINE>
        <LINE>no service timestamps debug datetime msec</LINE>
-       <LINE>service password-encryption</LINE>
        <LINE>!</LINE>
        <LINE>hostname R3</LINE>
        <LINE>!</LINE>
-       <LINE>enable secret 5 $1$mERr$9cTjUIEqNGurQiFU.ZeCi1</LINE>
        <LINE>!</LINE>
        <LINE>!</LINE>
        <LINE>!</LINE>
@@ -1043,13 +1031,10 @@
        <LINE>!</LINE>
        <LINE>!</LINE>
        <LINE>line con 0</LINE>
-       <LINE> password 7 0822455D0A16</LINE>
-       <LINE> login</LINE>
        <LINE>!</LINE>
        <LINE>line aux 0</LINE>
        <LINE>!</LINE>
        <LINE>line vty 0 4</LINE>
-       <LINE> password 7 0822455D0A16</LINE>
        <LINE> login</LINE>
        <LINE>!</LINE>
        <LINE>banner motd #Unauthorized access prohibited#</LINE>
@@ -1319,11 +1304,9 @@
        <LINE>version 12.2</LINE>
        <LINE>no service timestamps log datetime msec</LINE>
        <LINE>no service timestamps debug datetime msec</LINE>
-       <LINE>service password-encryption</LINE>
        <LINE>!</LINE>
        <LINE>hostname R4</LINE>
        <LINE>!</LINE>
-       <LINE>enable secret 5 $1$mERr$9cTjUIEqNGurQiFU.ZeCi1</LINE>
        <LINE>!</LINE>
        <LINE>!</LINE>
        <LINE>!</LINE>
@@ -1389,13 +1372,10 @@
        <LINE>!</LINE>
        <LINE>!</LINE>
        <LINE>line con 0</LINE>
-       <LINE> password 7 0822455D0A16</LINE>
-       <LINE> login</LINE>
        <LINE>!</LINE>
        <LINE>line aux 0</LINE>
        <LINE>!</LINE>
        <LINE>line vty 0 4</LINE>
-       <LINE> password 7 0822455D0A16</LINE>
        <LINE> login</LINE>
        <LINE>!</LINE>
        <LINE>banner motd #Unauthorized access prohibited#</LINE>
@@ -1701,11 +1681,9 @@
        <LINE>version 12.2</LINE>
        <LINE>no service timestamps log datetime msec</LINE>
        <LINE>no service timestamps debug datetime msec</LINE>
-       <LINE>service password-encryption</LINE>
        <LINE>!</LINE>
        <LINE>hostname R6</LINE>
        <LINE>!</LINE>
-       <LINE>enable secret 5 $1$mERr$9cTjUIEqNGurQiFU.ZeCi1</LINE>
        <LINE>!</LINE>
        <LINE>!</LINE>
        <LINE>!</LINE>
@@ -1776,13 +1754,10 @@
        <LINE>!</LINE>
        <LINE>!</LINE>
        <LINE>line con 0</LINE>
-       <LINE> password 7 0822455D0A16</LINE>
-       <LINE> login</LINE>
        <LINE>!</LINE>
        <LINE>line aux 0</LINE>
        <LINE>!</LINE>
        <LINE>line vty 0 4</LINE>
-       <LINE> password 7 0822455D0A16</LINE>
        <LINE> login</LINE>
        <LINE>!</LINE>
        <LINE>banner motd #Unauthorized access prohibited#</LINE>
@@ -2088,11 +2063,9 @@
        <LINE>version 12.2</LINE>
        <LINE>no service timestamps log datetime msec</LINE>
        <LINE>no service timestamps debug datetime msec</LINE>
-       <LINE>service password-encryption</LINE>
        <LINE>!</LINE>
        <LINE>hostname R5</LINE>
        <LINE>!</LINE>
-       <LINE>enable secret 5 $1$mERr$9cTjUIEqNGurQiFU.ZeCi1</LINE>
        <LINE>!</LINE>
        <LINE>!</LINE>
        <LINE>!</LINE>
@@ -2163,13 +2136,10 @@
        <LINE>!</LINE>
        <LINE>!</LINE>
        <LINE>line con 0</LINE>
-       <LINE> password 7 0822455D0A16</LINE>
-       <LINE> login</LINE>
        <LINE>!</LINE>
        <LINE>line aux 0</LINE>
        <LINE>!</LINE>
        <LINE>line vty 0 4</LINE>
-       <LINE> password 7 0822455D0A16</LINE>
        <LINE> login</LINE>
        <LINE>!</LINE>
        <LINE>banner motd #Unauthorized access prohibited#</LINE>
@@ -2439,11 +2409,9 @@
        <LINE>version 12.2</LINE>
        <LINE>no service timestamps log datetime msec</LINE>
        <LINE>no service timestamps debug datetime msec</LINE>
-       <LINE>service password-encryption</LINE>
        <LINE>!</LINE>
        <LINE>hostname R</LINE>
        <LINE>!</LINE>
-       <LINE>enable secret 5 $1$mERr$9cTjUIEqNGurQiFU.ZeCi1</LINE>
        <LINE>!</LINE>
        <LINE>!</LINE>
        <LINE>!</LINE>
@@ -2502,13 +2470,10 @@
        <LINE>!</LINE>
        <LINE>!</LINE>
        <LINE>line con 0</LINE>
-       <LINE> password 7 0822455D0A16</LINE>
-       <LINE> login</LINE>
        <LINE>!</LINE>
        <LINE>line aux 0</LINE>
        <LINE>!</LINE>
        <LINE>line vty 0 4</LINE>
-       <LINE> password 7 0822455D0A16</LINE>
        <LINE> login</LINE>
        <LINE>!</LINE>
        <LINE>banner motd #Unauthorized access prohibited#</LINE>
@@ -9459,11 +9424,9 @@ zcK2vOBkmJso2EpTjaYvIQNeZutuHr1XoiStqHW3zJhOjIZtvcrwnAspqdw=
        <LINE>version 12.2</LINE>
        <LINE>no service timestamps log datetime msec</LINE>
        <LINE>no service timestamps debug datetime msec</LINE>
-       <LINE>service password-encryption</LINE>
        <LINE>!</LINE>
        <LINE>hostname R2</LINE>
        <LINE>!</LINE>
-       <LINE>enable secret 5 $1$mERr$9cTjUIEqNGurQiFU.ZeCi1</LINE>
        <LINE>!</LINE>
        <LINE>!</LINE>
        <LINE>!</LINE>
@@ -9536,13 +9499,10 @@ zcK2vOBkmJso2EpTjaYvIQNeZutuHr1XoiStqHW3zJhOjIZtvcrwnAspqdw=
        <LINE>!</LINE>
        <LINE>!</LINE>
        <LINE>line con 0</LINE>
-       <LINE> password 7 0822455D0A16</LINE>
-       <LINE> login</LINE>
        <LINE>!</LINE>
        <LINE>line aux 0</LINE>
        <LINE>!</LINE>
        <LINE>line vty 0 4</LINE>
-       <LINE> password 7 0822455D0A16</LINE>
        <LINE> login</LINE>
        <LINE>!</LINE>
        <LINE>banner motd #Unauthorized access prohibited#</LINE>
@@ -9812,11 +9772,9 @@ zcK2vOBkmJso2EpTjaYvIQNeZutuHr1XoiStqHW3zJhOjIZtvcrwnAspqdw=
        <LINE>version 12.2</LINE>
        <LINE>no service timestamps log datetime msec</LINE>
        <LINE>no service timestamps debug datetime msec</LINE>
-       <LINE>service password-encryption</LINE>
        <LINE>!</LINE>
        <LINE>hostname R1</LINE>
        <LINE>!</LINE>
-       <LINE>enable secret 5 $1$mERr$9cTjUIEqNGurQiFU.ZeCi1</LINE>
        <LINE>!</LINE>
        <LINE>!</LINE>
        <LINE>!</LINE>
@@ -9878,13 +9836,10 @@ zcK2vOBkmJso2EpTjaYvIQNeZutuHr1XoiStqHW3zJhOjIZtvcrwnAspqdw=
        <LINE>!</LINE>
        <LINE>!</LINE>
        <LINE>line con 0</LINE>
-       <LINE> password 7 0822455D0A16</LINE>
-       <LINE> login</LINE>
        <LINE>!</LINE>
        <LINE>line aux 0</LINE>
        <LINE>!</LINE>
        <LINE>line vty 0 4</LINE>
-       <LINE> password 7 0822455D0A16</LINE>
        <LINE> login</LINE>
        <LINE>!</LINE>
        <LINE>banner motd #Unauthorized access prohibited#</LINE>
@@ -10154,11 +10109,9 @@ zcK2vOBkmJso2EpTjaYvIQNeZutuHr1XoiStqHW3zJhOjIZtvcrwnAspqdw=
        <LINE>version 12.2</LINE>
        <LINE>no service timestamps log datetime msec</LINE>
        <LINE>no service timestamps debug datetime msec</LINE>
-       <LINE>service password-encryption</LINE>
        <LINE>!</LINE>
        <LINE>hostname R3</LINE>
        <LINE>!</LINE>
-       <LINE>enable secret 5 $1$mERr$9cTjUIEqNGurQiFU.ZeCi1</LINE>
        <LINE>!</LINE>
        <LINE>!</LINE>
        <LINE>!</LINE>
@@ -10225,13 +10178,10 @@ zcK2vOBkmJso2EpTjaYvIQNeZutuHr1XoiStqHW3zJhOjIZtvcrwnAspqdw=
        <LINE>!</LINE>
        <LINE>!</LINE>
        <LINE>line con 0</LINE>
-       <LINE> password 7 0822455D0A16</LINE>
-       <LINE> login</LINE>
        <LINE>!</LINE>
        <LINE>line aux 0</LINE>
        <LINE>!</LINE>
        <LINE>line vty 0 4</LINE>
-       <LINE> password 7 0822455D0A16</LINE>
        <LINE> login</LINE>
        <LINE>!</LINE>
        <LINE>banner motd #Unauthorized access prohibited#</LINE>
@@ -10501,11 +10451,9 @@ zcK2vOBkmJso2EpTjaYvIQNeZutuHr1XoiStqHW3zJhOjIZtvcrwnAspqdw=
        <LINE>version 12.2</LINE>
        <LINE>no service timestamps log datetime msec</LINE>
        <LINE>no service timestamps debug datetime msec</LINE>
-       <LINE>service password-encryption</LINE>
        <LINE>!</LINE>
        <LINE>hostname R4</LINE>
        <LINE>!</LINE>
-       <LINE>enable secret 5 $1$mERr$9cTjUIEqNGurQiFU.ZeCi1</LINE>
        <LINE>!</LINE>
        <LINE>!</LINE>
        <LINE>!</LINE>
@@ -10571,13 +10519,10 @@ zcK2vOBkmJso2EpTjaYvIQNeZutuHr1XoiStqHW3zJhOjIZtvcrwnAspqdw=
        <LINE>!</LINE>
        <LINE>!</LINE>
        <LINE>line con 0</LINE>
-       <LINE> password 7 0822455D0A16</LINE>
-       <LINE> login</LINE>
        <LINE>!</LINE>
        <LINE>line aux 0</LINE>
        <LINE>!</LINE>
        <LINE>line vty 0 4</LINE>
-       <LINE> password 7 0822455D0A16</LINE>
        <LINE> login</LINE>
        <LINE>!</LINE>
        <LINE>banner motd #Unauthorized access prohibited#</LINE>
@@ -10847,11 +10792,9 @@ zcK2vOBkmJso2EpTjaYvIQNeZutuHr1XoiStqHW3zJhOjIZtvcrwnAspqdw=
        <LINE>version 12.2</LINE>
        <LINE>no service timestamps log datetime msec</LINE>
        <LINE>no service timestamps debug datetime msec</LINE>
-       <LINE>service password-encryption</LINE>
        <LINE>!</LINE>
        <LINE>hostname R6</LINE>
        <LINE>!</LINE>
-       <LINE>enable secret 5 $1$mERr$9cTjUIEqNGurQiFU.ZeCi1</LINE>
        <LINE>!</LINE>
        <LINE>!</LINE>
        <LINE>!</LINE>
@@ -10922,13 +10865,10 @@ zcK2vOBkmJso2EpTjaYvIQNeZutuHr1XoiStqHW3zJhOjIZtvcrwnAspqdw=
        <LINE>!</LINE>
        <LINE>!</LINE>
        <LINE>line con 0</LINE>
-       <LINE> password 7 0822455D0A16</LINE>
-       <LINE> login</LINE>
        <LINE>!</LINE>
        <LINE>line aux 0</LINE>
        <LINE>!</LINE>
        <LINE>line vty 0 4</LINE>
-       <LINE> password 7 0822455D0A16</LINE>
        <LINE> login</LINE>
        <LINE>!</LINE>
        <LINE>banner motd #Unauthorized access prohibited#</LINE>
@@ -11198,11 +11138,9 @@ zcK2vOBkmJso2EpTjaYvIQNeZutuHr1XoiStqHW3zJhOjIZtvcrwnAspqdw=
        <LINE>version 12.2</LINE>
        <LINE>no service timestamps log datetime msec</LINE>
        <LINE>no service timestamps debug datetime msec</LINE>
-       <LINE>service password-encryption</LINE>
        <LINE>!</LINE>
        <LINE>hostname R5</LINE>
        <LINE>!</LINE>
-       <LINE>enable secret 5 $1$mERr$9cTjUIEqNGurQiFU.ZeCi1</LINE>
        <LINE>!</LINE>
        <LINE>!</LINE>
        <LINE>!</LINE>
@@ -11273,13 +11211,10 @@ zcK2vOBkmJso2EpTjaYvIQNeZutuHr1XoiStqHW3zJhOjIZtvcrwnAspqdw=
        <LINE>!</LINE>
        <LINE>!</LINE>
        <LINE>line con 0</LINE>
-       <LINE> password 7 0822455D0A16</LINE>
-       <LINE> login</LINE>
        <LINE>!</LINE>
        <LINE>line aux 0</LINE>
        <LINE>!</LINE>
        <LINE>line vty 0 4</LINE>
-       <LINE> password 7 0822455D0A16</LINE>
        <LINE> login</LINE>
        <LINE>!</LINE>
        <LINE>banner motd #Unauthorized access prohibited#</LINE>
@@ -11549,11 +11484,9 @@ zcK2vOBkmJso2EpTjaYvIQNeZutuHr1XoiStqHW3zJhOjIZtvcrwnAspqdw=
        <LINE>version 12.2</LINE>
        <LINE>no service timestamps log datetime msec</LINE>
        <LINE>no service timestamps debug datetime msec</LINE>
-       <LINE>service password-encryption</LINE>
        <LINE>!</LINE>
        <LINE>hostname R</LINE>
        <LINE>!</LINE>
-       <LINE>enable secret 5 $1$mERr$9cTjUIEqNGurQiFU.ZeCi1</LINE>
        <LINE>!</LINE>
        <LINE>!</LINE>
        <LINE>!</LINE>
@@ -11612,13 +11545,10 @@ zcK2vOBkmJso2EpTjaYvIQNeZutuHr1XoiStqHW3zJhOjIZtvcrwnAspqdw=
        <LINE>!</LINE>
        <LINE>!</LINE>
        <LINE>line con 0</LINE>
-       <LINE> password 7 0822455D0A16</LINE>
-       <LINE> login</LINE>
        <LINE>!</LINE>
        <LINE>line aux 0</LINE>
        <LINE>!</LINE>
        <LINE>line vty 0 4</LINE>
-       <LINE> password 7 0822455D0A16</LINE>
        <LINE> login</LINE>
        <LINE>!</LINE>
        <LINE>banner motd #Unauthorized access prohibited#</LINE>

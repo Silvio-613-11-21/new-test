@@ -127,10 +127,8 @@ def iface_lines(host, port):
 def config(host):
     L = ["!", "version 12.2",
          "no service timestamps log datetime msec",
-         "no service timestamps debug datetime msec",
-         "service password-encryption", "!",
-         f"hostname {host}", "!",
-         "enable secret 5 $1$mERr$9cTjUIEqNGurQiFU.ZeCi1", "!"]
+         "no service timestamps debug datetime msec", "!",
+         f"hostname {host}", "!", "!"]
     L += ["!"] * 7 + ["ip cef", "no ipv6 cef"] + ["!"] * 17
 
     used = {p for (d, p) in IFACE if d == host}
@@ -193,9 +191,9 @@ def config(host):
     for n, m, nh in static:
         L.append(f"ip route {n} {m} {nh}")
     L += ["!", "!", "!", "no cdp run", "!", "!", "!", "!", "!",
-          "line con 0", " password 7 0822455D0A16", " login", "!",
+          "line con 0", "!",
           "line aux 0", "!",
-          "line vty 0 4", " password 7 0822455D0A16", " login", "!",
+          "line vty 0 4", " login", "!",
           f"banner motd #{BANNER}#", "!", "!", "!", "end"]
     return L
 
