@@ -2490,7 +2490,7 @@
        <LINE>ip classless</LINE>
        <LINE>ip route 192.168.0.0 255.255.0.0 15.54.234.34</LINE>
        <LINE>ip route 15.54.234.32 255.255.255.240 15.54.234.34</LINE>
-       <LINE>ip route 172.40.0.0 255.254.0.0 15.54.234.50</LINE>
+       <LINE>ip route 172.40.0.0 255.252.0.0 15.54.234.50</LINE>
        <LINE>ip route 15.54.234.48 255.255.255.240 15.54.234.50</LINE>
        <LINE>!</LINE>
        <LINE>!</LINE>
@@ -11600,7 +11600,7 @@ zcK2vOBkmJso2EpTjaYvIQNeZutuHr1XoiStqHW3zJhOjIZtvcrwnAspqdw=
        <LINE>ip classless</LINE>
        <LINE>ip route 192.168.0.0 255.255.0.0 15.54.234.34</LINE>
        <LINE>ip route 15.54.234.32 255.255.255.240 15.54.234.34</LINE>
-       <LINE>ip route 172.40.0.0 255.254.0.0 15.54.234.50</LINE>
+       <LINE>ip route 172.40.0.0 255.252.0.0 15.54.234.50</LINE>
        <LINE>ip route 15.54.234.48 255.255.255.240 15.54.234.50</LINE>
        <LINE>!</LINE>
        <LINE>!</LINE>
